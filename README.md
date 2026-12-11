@@ -249,36 +249,16 @@ Self-written learning library: 17 web-security modules and 8 network-pentesting 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShapakID&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShapakID&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShapakID&theme=tokyonight" width="100%"/>
+
+<br/>
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShapakID&theme=tokyonight"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShapakID&theme=tokyonight"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=ShapakID&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD"/>
-
-</div>
-
-<br/>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ShapakID&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7" />
-
-</div>
-
-<br/>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShapakID&theme=tokyo-night&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&hide_border=true" width="100%"/>
 
 </div>
 
