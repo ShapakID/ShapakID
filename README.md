@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=2DD4BF,10B981,0EA5E9&height=200&section=header&text=Shapak&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20developer%20%C2%B7%20Security%20learner%20%C2%B7%20Information%20Systems%20%40%20UNTAD&descAlignY=58&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=900&lines=I+build+web+apps+people+actually+use;PHP+%2B+TypeScript+%2B+Node.js%2C+most+days;I+break+my+own+lab+to+learn+security;If+I+can%27t+explain+it%2C+I+don%27t+know+it" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=900&lines=PHP+%2B+TypeScript+%2B+Node.js%2C+most+days;Web+apps+for+class+and+for+real+users;A+vulnerable+lab+I+run+to+practice+security;Reading+code%2C+then+writing+the+fix" alt="typing" />
 
 <br/>
 
@@ -27,11 +27,11 @@
 
 ## About
 
-Information Systems student at Universitas Tadulako, Palu. Most of what I know comes from building real things: a class portal, a room reservation system for the faculty building, an attendance app for lecturers. Class projects that ended up being used by actual people.
+I study Information Systems at Universitas Tadulako in Palu. I learned most of this by building: a class portal, a room reservation system for the faculty building, an attendance app for lecturers. All three started as class projects.
 
-The other half is security. I run a vulnerable web lab on my own hardware — Dockerized targets, an isolated network, a flag-based Arena — and write down everything I break.
+The other half is security. I run a vulnerable web lab on my own hardware: Dockerized targets, an isolated network, a flag-based Arena. When something breaks, I write down why.
 
-I like code I can explain, deployments I can roll back, and notes I can reread a year later.
+I prefer code I can explain and deployments I can roll back.
 
 ---
 
@@ -70,19 +70,19 @@ I like code I can explain, deployments I can roll back, and notes I can reread a
 
 ## Projects
 
-**sistem-absensi-mahasiswa** — `PHP 8.3` `CodeIgniter 4` `MySQL`
-Attendance system for lecturers: master data, class sessions, attendance records, and recap reports. A five-person Software Engineering & DevOps course project.
+**sistem-absensi-mahasiswa** · `PHP 8.3` `CodeIgniter 4` `MySQL`
+Attendance system for lecturers: master data, class sessions, attendance records, recap reports. Built with four teammates for a Software Engineering & DevOps course.
 [Live demo](https://sistem-absensi-mahasiswa-two.vercel.app) · [Repo](https://github.com/ShapakID/sistem-absensi-mahasiswa)
 
-**SIRAMA** — `JavaScript` `interactive 2D floor plan`
+**SIRAMA** · `JavaScript` `interactive 2D floor plan`
 Room reservation and facility operations for Gedung Serbaguna, Faculty of Engineering: collision-free booking, 12 rooms on 2 floors, 11 projectors, incident reporting.
 [Repo](https://github.com/ShapakID/Project-SIRAMA)
 
-**SI-A-Page** — `Next.js 15` `Tailwind` `Turso/LibSQL` `NextAuth`
-Class portal for Information Systems A: schedules with day-before confirmation, personal task tracker, and announcements managed by class officers.
+**SI-A-Page** · `Next.js 15` `Tailwind` `Turso/LibSQL` `NextAuth`
+Class portal for Information Systems A: schedules with day-before confirmation, a task tracker, and announcements edited by class officers.
 [Live](https://si-a-page.vercel.app) · [Repo](https://github.com/ShapakID/SI-A-Page)
 
-**WhatsApp + Discord Bot** — `JavaScript` `WhatsApp API` `Discord API`
+**WhatsApp + Discord Bot** · `JavaScript` `WhatsApp API` `Discord API`
 Logs every interaction in real time, then forecasts traffic with Support Vector Regression for a Statistics & Probability final project.
 [Repo](https://github.com/ShapakID/WhatsApp-Discord-Bot)
 
@@ -90,17 +90,15 @@ Logs every interaction in real time, then forecasts traffic with Support Vector 
 
 ## Security practice
 
-I keep a vulnerable web lab on my own hardware: a web app, an Arena, and breakable targets in Docker. The targets sit on an isolated network with no egress route, and containers start manually — a compromised host never reaches the LAN, the tailnet, or the internet.
-
-The notes stay private. What matters to me is getting the practice right.
+I keep a vulnerable web lab on my own hardware: a web app, an Arena, and Dockerized targets. The targets sit on an isolated network. Containers start by hand, so a compromised host reaches nothing outside Docker. The notes stay private.
 
 ---
 
 ## Currently
 
-- Reading OWASP Top 10 in practice, module by module, and adding lab exercises for each
-- Moving further into Linux privilege escalation and network pentesting
-- Cleaning up deployment: CI/CD, containers, and backups that actually restore
+- Working through OWASP Top 10 one module at a time, with a lab exercise for each
+- Practicing Linux privilege escalation and network pentesting
+- Setting up CI/CD and backups, then testing that restores work
 
 ---
 
@@ -137,7 +135,7 @@ The notes stay private. What matters to me is getting the practice right.
 
 `shapak.my.id` · [GitHub](https://github.com/ShapakID)
 
-<sub>Build it, test it, write it down. Then fix what the test found.</sub>
+<sub>Palu, Sulawesi Tengah, Indonesia</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9,10B981,2DD4BF&height=120&section=footer" width="100%"/>
 
