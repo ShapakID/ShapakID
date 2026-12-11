@@ -1,326 +1,126 @@
-<div align="center">
+# 💻 `shapak@untad`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shapak&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Web%20Builder%20%7C%20Cybersecurity%20Learner&descAlignY=58&descSize=18" width="100%"/>
+> Information Systems student. Web builder. Breaks my own lab before someone else does.
 
-<a href="https://github.com/ShapakID">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=950&lines=Building+web+apps+that+actually+ship;PHP+%2B+TypeScript+%2B+Node.js+everyday+tools;Learning+offense+to+build+better+defense;Turning+class+assignments+into+real+products" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Undergraduate](https://img.shields.io/badge/Information%20Systems-Undergraduate-6D28D9?style=flat-square&logo=googlescholar&logoColor=white)
-![Class](https://img.shields.io/badge/UNTAD-Class%20of-8B5CF6?style=flat-square&logo=bookstack&logoColor=white)
-![Location](https://img.shields.io/badge/Palu-Central%20Sulawesi%2C%20Indonesia-7C3AED?style=flat-square&logo=googlemaps&logoColor=white)
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://shapak.my.id)
-[![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShapakID)
-[![CySec Notes](https://img.shields.io/badge/CySec%20Notes-5B21B6?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/ShapakID/Materi-CySec)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ShapakID&color=8b5cf6&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/ShapakID?color=a78bfa&style=flat-square&label=Followers)
-![Stars](https://img.shields.io/github/stars/ShapakID?color=7c3aed&style=flat-square&label=Stars)
-
-</div>
-
-<br/>
-
----
-
-## 🪷 About Me
-
-```yaml
-name: Shapak (ShapakID)
-role: Web Developer & Cybersecurity Learner
-program: Sistem Informasi @ Universitas Tadulako (2025 – Present)
-focus: Web apps (PHP / TypeScript / Node.js), Linux, and hands-on security labs
-philosophy: "Understand how it breaks, then build it properly."
-currently_building: Personal cyber range + course materials for web security and network pentesting
+```console
+shapak@untad
+────────────
+OS       Windows 10 + WSL2 (kali-linux)
+Shell    bash
+Editor   VS Code
+Langs    PHP · TypeScript · JavaScript · Python
+Focus    web apps · linux · security labs
+Status   online, probably debugging something
 ```
 
-I'm an Information Systems student who likes building things end to end — from class portals and reservation systems to self-hosted infrastructure. Most of what I know comes from shipping small projects, reading source code, and breaking my own lab on purpose.
-
-My cybersecurity notes are public: 17 web-security modules and 8 network-pentesting modules, complete with an intentionally vulnerable lab that runs on my own hardware.
-
-**🎯 Open To:**
-- Web development collaborations (PHP, TypeScript, Node.js)
-- Web security / pentesting practice and CTF-style challenges
-- Open-source contribution in tooling and learning resources
-
-<br/>
+[![Portfolio](https://img.shields.io/badge/shapak.my.id-0EA5E9?style=flat-square&logo=vercel&logoColor=white)](https://shapak.my.id)
+[![CySec Notes](https://img.shields.io/badge/Materi--CySec-22C55E?style=flat-square&logo=bookstack&logoColor=white)](https://github.com/ShapakID/Materi-CySec)
+![Views](https://komarev.com/ghpvc/?username=ShapakID&color=14b8a6&style=flat-square&label=views)
 
 ---
 
-## 🧩 Tech Stack
+## `$ whoami`
 
-**Languages**
-![PHP](https://skillicons.dev/icons?i=php)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
-![Python](https://skillicons.dev/icons?i=py)
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
+Saya mahasiswa Sistem Informasi di Universitas Tadulako, Palu. Sehari-hari bikin aplikasi web — dari portal kelas, sistem reservasi ruangan, sampai absensi kampus — dan sesekali membongkar aplikasi sendiri untuk belajar keamanan.
 
-**Frontend**
-![Next.js](https://skillicons.dev/icons?i=nextjs)
-![React](https://skillicons.dev/icons?i=react)
-![TailwindCSS](https://skillicons.dev/icons?i=tailwind)
-![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
-
-**Backend & Databases**
-![Node.js](https://skillicons.dev/icons?i=nodejs)
-![CodeIgniter](https://skillicons.dev/icons?i=codeigniter)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![SQLite](https://skillicons.dev/icons?i=sqlite)
-
-**Cloud, DevOps & Tooling**
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Vercel](https://skillicons.dev/icons?i=vercel)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Linux](https://skillicons.dev/icons?i=linux)
-![Bash](https://skillicons.dev/icons?i=bash)
-![VSCode](https://skillicons.dev/icons?i=vscode)
-
-<br/>
+Yang saya tulis, saya pakai sendiri. Yang saya pelajari soal serangan, saya catat jadi materi publik di `Materi-CySec` (17 modul keamanan web + 8 modul pentesting jaringan), lengkap dengan lab rentan yang jalan di perangkat sendiri.
 
 ---
 
-## 🧠 Areas of Focus & Interest
+## `$ ls ~/stack`
 
-| Domain | Focus Level | Details |
+**Bahasa** — ![PHP](https://skillicons.dev/icons?i=php) ![TS](https://skillicons.dev/icons?i=ts) ![JS](https://skillicons.dev/icons?i=js) ![Python](https://skillicons.dev/icons?i=py) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
+
+**Web** — ![Next.js](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Node](https://skillicons.dev/icons?i=nodejs) ![CodeIgniter](https://skillicons.dev/icons?i=codeigniter)
+
+**Data & Tools** — ![MySQL](https://skillicons.dev/icons?i=mysql) ![SQLite](https://skillicons.dev/icons?i=sqlite) ![Docker](https://skillicons.dev/icons?i=docker) ![Linux](https://skillicons.dev/icons?i=linux) ![Bash](https://skillicons.dev/icons?i=bash) ![Git](https://skillicons.dev/icons?i=git) ![Vercel](https://skillicons.dev/icons?i=vercel)
+
+---
+
+## `$ ls ~/projects`
+
+| Proyek | Isi | Stack |
 |---|---|---|
-| Web Development | Core | PHP (CodeIgniter 4), Next.js + TypeScript, Express/Node.js, MySQL & SQLite |
-| Cybersecurity | Growing | Web app pentesting, Linux privilege escalation, network attacks — studied through a self-built vulnerable lab |
-| Infrastructure & Self-hosting | Applied | Linux servers, Docker, Cloudflare tunnels, private tailnet access |
-| Data & Mini-Research | Working Knowledge | Time-series interaction logging and SVR-based traffic forecasting |
-
-<br/>
-
----
-
-## 🚀 Featured Projects
-
-<details>
-<summary><b>🧾 Sistem Absensi Mahasiswa — Attendance System (CodeIgniter 4)</b></summary>
-<br/>
-
-Web-based student attendance system built for a Software Engineering & DevOps course, covering students, courses, class sessions, attendance records, and recap reports.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | PHP 8.3, CodeIgniter 4, MySQL |
-| **Scope** | Single-role flow (lecturer): master data → sessions → attendance → reports |
-| **Focus** | CI/CD workflow practice, clean MVC structure |
-| **Team** | 5-person group project |
-| **Demo** | [sistem-absensi-mahasiswa-two.vercel.app](https://sistem-absensi-mahasiswa-two.vercel.app) |
-| **Repository** | [ShapakID/sistem-absensi-mahasiswa](https://github.com/ShapakID/sistem-absensi-mahasiswa) |
-
-</details>
-
-<details>
-<summary><b>🏛️ SIRAMA — Room Reservation & Management System</b></summary>
-<br/>
-
-Operations system for Gedung Serbaguna, Faculty of Engineering, Universitas Tadulako: class schedule monitoring, collision-free lab reservations, projector inventory, and facility incident reporting.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | JavaScript, interactive 2D floor plan |
-| **Scope** | 12 rooms across 2 floors, 11 projectors, reservation + incident workflows |
-| **Focus** | Anti-collision reservation logic, operational dashboards |
-| **Repository** | [ShapakID/Project-SIRAMA](https://github.com/ShapakID/Project-SIRAMA) |
-
-</details>
-
-<details>
-<summary><b>🎓 SI-A Page — Student Portal for Information Systems A</b></summary>
-<br/>
-
-Lightweight class portal with dynamic schedules (H-1 confirmation), personal task tracker, and class-wide announcements.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | Next.js 15 (App Router), Tailwind CSS, LibSQL/Turso, NextAuth (Google OAuth) |
-| **Focus** | Real-time schedule changes, lightweight UX, zero-noise design |
-| **Live** | [si-a-page.vercel.app](https://si-a-page.vercel.app) |
-| **Repository** | [ShapakID/SI-A-Page](https://github.com/ShapakID/SI-A-Page) |
-
-</details>
-
-<details>
-<summary><b>⛏️ mc-host — Minecraft Server Manager for Android (Termux)</b></summary>
-<br/>
-
-Remote dashboard to run and monitor a Paper Minecraft server hosted on an Android phone via Termux, without root.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | Node.js, Express, WebSocket, TypeScript, React, Tailwind CSS |
-| **Architecture** | Server on Termux, dashboard client over LAN or tunnel |
-| **Focus** | Low-resource hosting, remote console and process control |
-| **Repository** | [ShapakID/mc-host](https://github.com/ShapakID/mc-host) |
-
-</details>
-
-<details>
-<summary><b>🤖 WhatsApp + Discord Bot with SVR Traffic Forecasting</b></summary>
-<br/>
-
-Multi-platform bot that logs every interaction in real time and uses Support Vector Regression to forecast traffic for a Statistics & Probability final project.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | JavaScript, WhatsApp & Discord APIs |
-| **Data** | Real-time interaction logger → time-series dataset |
-| **Focus** | Applying regression forecasting to real chat traffic |
-| **Repository** | [ShapakID/WhatsApp-Discord-Bot](https://github.com/ShapakID/WhatsApp-Discord-Bot) |
-
-</details>
-
-<details>
-<summary><b>📚 Materi CySec — Web Security & Network Pentesting Curriculum</b></summary>
-<br/>
-
-Self-written learning library: 17 web-security modules and 8 network-pentesting modules, plus an intentionally vulnerable lab (Arena + targets) hosted on my own hardware behind a Cloudflare tunnel.
-
-| Aspect | Detail |
-|---|---|
-| **Content** | OWASP-style web attacks, SQLi, XSS, file upload, path traversal, API abuse, Linux privilege escalation, kernel/linker hijacking, hardening |
-| **Lab** | Dockerized vulnerable targets, isolated network, flag-based Arena |
-| **Repository** | [ShapakID/Materi-CySec](https://github.com/ShapakID/Materi-CySec) |
-
-</details>
-
-<br/>
+| [**sistem-absensi-mahasiswa**](https://github.com/ShapakID/sistem-absensi-mahasiswa) | Absensi kuliah: mahasiswa, mata kuliah, sesi, rekap. Ada [demo live](https://sistem-absensi-mahasiswa-two.vercel.app). | PHP 8.3 · CodeIgniter 4 · MySQL |
+| [**Project-SIRAMA**](https://github.com/ShapakID/Project-SIRAMA) | Reservasi ruang GSG Teknik UNTAD, anti-bentrok, denah 2D, inventaris proyektor, laporan insiden. | JavaScript |
+| [**SI-A-Page**](https://github.com/ShapakID/SI-A-Page) | Portal kelas SI-A: jadwal dinamis, tracker tugas, [live di Vercel](https://si-a-page.vercel.app). | Next.js 15 · Tailwind · Turso · NextAuth |
+| [**mc-host**](https://github.com/ShapakID/mc-host) | Kelola server Minecraft Paper dari HP Android (Termux), dashboard remote tanpa root. | TypeScript · Express · WebSocket · React |
+| [**WhatsApp-Discord-Bot**](https://github.com/ShapakID/WhatsApp-Discord-Bot) | Bot dua platform + logger interaksi real-time, trafik diramal pakai SVR (tugas Statistika). | JavaScript |
+| [**Materi-CySec**](https://github.com/ShapakID/Materi-CySec) | Kurikulum belajar keamanan: web (17 modul) + pentesting jaringan (8 modul), plus lab rentan. | Markdown · nginx · Docker |
 
 ---
 
-## 🎓 Education & Journey
-
-### Sistem Informasi — Universitas Tadulako
-**2025 – Present**
-
-- Coursework across programming, databases, software engineering, statistics, and information systems.
-- Group projects: attendance system (CodeIgniter 4), room reservation platform (SIRAMA), class portal (Next.js).
-- Independent track: web application security and network pentesting, documented publicly in `Materi-CySec`.
-
-`PHP` `CodeIgniter 4` `TypeScript` `Next.js` `MySQL` `Linux`
-
-<br/>
-
-### Self-hosted Lab & Infrastructure
-**2026 – Present**
-
-- Built and maintained a vulnerable web lab (Arena + targets) used for hands-on practice.
-- Ran it on a Linux SBC, then migrated to a Windows + WSL2 + Docker host with manual start/stop.
-- Hardened network egress so compromised targets cannot reach the LAN or tailnet.
-
-`Docker` `WSL2` `Cloudflare Tunnel` `Tailscale` `nginx`
-
-<br/>
-
----
-
-## 📜 Certifications
-
-*Building this section — coursework and lab write-ups are in `Materi-CySec` in the meantime.*
-
-<br/>
-
----
-
-## 💻 Coding Profiles
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-ShapakID-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShapakID)
-
-</div>
-
-<br/>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShapakID&theme=tokyonight" width="100%"/>
-
-<br/>
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShapakID&theme=tokyonight"/>
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShapakID&theme=tokyonight"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ShapakID&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD"/>
-
-</div>
-
-<br/>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
- <img src="https://raw.githubusercontent.com/ShapakID/ShapakID/output/snake.svg" alt="GitHub contribution snake animation" />
-
-</div>
-
-<br/>
-
----
-
-## 🎯 Current Focus
+## `$ cat current.yml`
 
 ```yaml
 learning:
-  - Web application security (OWASP Top 10 in practice)
-  - Linux privilege escalation and network pentesting
-  - Next.js App Router and type-safe backend patterns
-
+  - web app security (OWASP top 10, praktik langsung di lab sendiri)
+  - privilege escalation & network pentesting
 building:
-  - Lab exercises and write-ups for Materi-CySec
-  - Small tools that solve my own daily problems
-
+  - modul + latihan Materi-CySec
+  - tool kecil buat masalah harian sendiri
 exploring:
-  - CI/CD and containerized deployment
-  - Self-hosting with sane isolation and backups
-
+  - CI/CD, container, deployment yang gak ribet
+  - self-hosting dengan isolasi dan backup yang bener
 open_to:
-  - Web development collaborations
-  - Security learning groups and CTF practice
+  - kolaborasi web app
+  - grup belajar security / CTF
 ```
-
-<br/>
 
 ---
 
-## 📬 Connect With Me
+## `$ git log --oneline`
+
+```console
+* 2026  lab rentan pindah ke WSL2 + Docker, egress dikunci, start manual
+* 2026  SI-A Page, SIRAMA, sistem absensi rilis
+* 2025  mulai Sistem Informasi @ Universitas Tadulako
+```
+
+---
+
+## `$ cat /proc/stats`
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/shapak.my.id-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://shapak.my.id)
-[![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShapakID)
-[![CySec Notes](https://img.shields.io/badge/Materi%20CySec-5B21B6?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/ShapakID/Materi-CySec)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShapakID&theme=radical" width="100%"/>
+
+<br/>
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShapakID&theme=radical"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShapakID&theme=radical"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ShapakID&theme=radical&hide_border=true"/>
 
 </div>
 
-<br/>
-
 ---
+
+## `$ ./snake.sh`
 
 <div align="center">
 
-*"Build it, break it, document it, then build it again — properly."*
+<img src="https://raw.githubusercontent.com/ShapakID/ShapakID/output/snake.svg" alt="contribution snake" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+</div>
+
+---
+
+## `$ ping contact`
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://shapak.my.id)
+[![GitHub](https://img.shields.io/badge/GitHub-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShapakID)
+
+</div>
+
+---
+
+<div align="right">
+
+`exit 0` — *belajar dulu, ngoding kemudian, dokumentasi jangan lupa.*
 
 </div>
