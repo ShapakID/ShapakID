@@ -14,7 +14,6 @@
 
 [![Portfolio](https://img.shields.io/badge/shapak.my.id-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://shapak.my.id)
 [![GitHub](https://img.shields.io/badge/GitHub-ShapakID-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShapakID)
-[![Materi CySec](https://img.shields.io/badge/Materi--CySec-14B8A6?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/ShapakID/Materi-CySec)
 
 <br/>
 
@@ -30,7 +29,7 @@
 
 Information Systems student at Universitas Tadulako, Palu. Most of what I know comes from building real things: a class portal, a room reservation system for the faculty building, an attendance app for lecturers. Class projects that ended up being used by actual people.
 
-The other half is security. I run a vulnerable web lab on my own hardware — Dockerized targets, an isolated network, a flag-based Arena — and turn what I break into public notes.
+The other half is security. I run a vulnerable web lab on my own hardware — Dockerized targets, an isolated network, a flag-based Arena — and write down everything I break.
 
 I like code I can explain, deployments I can roll back, and notes I can reread a year later.
 
@@ -83,23 +82,17 @@ Room reservation and facility operations for Gedung Serbaguna, Faculty of Engine
 Class portal for Information Systems A: schedules with day-before confirmation, personal task tracker, and announcements managed by class officers.
 [Live](https://si-a-page.vercel.app) · [Repo](https://github.com/ShapakID/SI-A-Page)
 
-**mc-host** — `TypeScript` `Express` `WebSocket` `React`
-Remote dashboard to run and monitor a Paper Minecraft server hosted on an Android phone through Termux, without root.
-[Repo](https://github.com/ShapakID/mc-host)
-
 **WhatsApp + Discord Bot** — `JavaScript` `WhatsApp API` `Discord API`
 Logs every interaction in real time, then forecasts traffic with Support Vector Regression for a Statistics & Probability final project.
 [Repo](https://github.com/ShapakID/WhatsApp-Discord-Bot)
 
 ---
 
-## Security work
+## Security practice
 
-**Materi-CySec** — my own learning library: 17 web security modules and 8 network pentesting modules, written as I worked through them.
+I keep a vulnerable web lab on my own hardware: a web app, an Arena, and breakable targets in Docker. The targets sit on an isolated network with no egress route, and containers start manually — a compromised host never reaches the LAN, the tailnet, or the internet.
 
-The lab behind it: a web app, an Arena, and vulnerable targets in Docker on a network with no egress route. Containers start manually, so a compromised target never reaches the LAN, the tailnet, or the internet. Flags, accounts, and paths are all part of the exercises.
-
-[Repo](https://github.com/ShapakID/Materi-CySec)
+The notes stay private. What matters to me is getting the practice right.
 
 ---
 
@@ -142,7 +135,7 @@ The lab behind it: a web app, an Arena, and vulnerable targets in Docker on a ne
 
 <div align="center">
 
-`shapak.my.id` · [GitHub](https://github.com/ShapakID) · [Materi-CySec](https://github.com/ShapakID/Materi-CySec)
+`shapak.my.id` · [GitHub](https://github.com/ShapakID)
 
 <sub>Build it, test it, write it down. Then fix what the test found.</sub>
 
