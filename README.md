@@ -76,7 +76,7 @@ AI writes most of the code. This is what I've actually used to bring designs to 
 ![React](https://skillicons.dev/icons?i=react)
 ![Tailwind](https://skillicons.dev/icons?i=tailwind)
 ![Node.js](https://skillicons.dev/icons?i=nodejs)
-![CodeIgniter](https://skillicons.dev/icons?i=codeigniter)
+<img src="https://cdn.simpleicons.org/codeigniter/EF4223" width="48" height="48" alt="CodeIgniter" />
 ![MySQL](https://skillicons.dev/icons?i=mysql)
 ![SQLite](https://skillicons.dev/icons?i=sqlite)
 
